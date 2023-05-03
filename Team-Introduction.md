@@ -1,0 +1,5 @@
+# Welcome to Team Number C06
+## Mentor Name: Prof. Sushant Jadhav
+|Roll No.|Name|Mobile|Branch|Photo|
+|--------|----|------|------|-----|
+|302|akhilesh|8861814369|cse|![](https://th.bing.com/th/id/R.5b2b65c390263761e8089fe42c617512?rik=Krk%2bsJW%2baIUIWw&riu=http%3a%2f%2fimages5.fanpop.com%2fimage%2fphotos%2f28000000%2frandomised-random-28065165-1024-819.jpg&ehk=5EwtKjhNaCpv2WoxrGQ6hQfUGbEnlkAb3g5OZSIKIhc%3d&risl=&pid=ImgRaw&r=0)|
