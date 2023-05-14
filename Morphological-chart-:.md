@@ -1,5 +1,5 @@
 # Activity 3:
-Morphological chart 
+### Morphological chart 
 |sl no|sub functions|means 1|means 2|means 3|means 4|
 |----|------------|------|------|------|------|
 |1|sensing medicine|![image](https://github.com/CEER-C/C6/assets/131231087/0537c9cb-934d-4fd2-9bab-7cb7a3bebc2f)|![image](https://github.com/CEER-C/C6/assets/131231087/e78b2dac-f7d5-4d56-8d52-68bbdc47faa7)|![image](https://github.com/CEER-C/C6/assets/131231087/6129e1e4-b71d-443c-80c2-0c37b42c9b7e)|![image](https://github.com/CEER-C/C6/assets/131231087/e230f4b1-2611-446e-8887-4928839ce7d8)|
