@@ -70,9 +70,9 @@ remove this text and add image here
 |------|-------|--------|---------|----------|----------|
 | Safety | 3 | Datum | ++ | + | - |
 | Ease of use |2|Datum|++|-|0|
-| portability |9|Datum|++|-|-|
-| use at different places |4|Datum|0|-|+|
-| cost |6|Datum|+|+|+|
+| Portability |9|Datum|++|-|-|
+| Use at different places |4|Datum|0|-|+|
+| Cost |6|Datum|+|+|+|
 | Score (+) |||32|18|10|
 | Score (-) |||0|6|-21|
 | Total ||0|32|12|-11|
