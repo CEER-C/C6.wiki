@@ -12,10 +12,10 @@
 
 
 ## 2.2 Function Tree
-!
+remove this text and add image here 
 
 ## 2.3 Functional Clustering
-!
+remove this text and add image here 
 
 
 
@@ -29,17 +29,27 @@
 
      
 ## 2.5 Establishing Means-Morphological chart
-
+|Sl no|Sub functions|Means 1|Means 2|Means 3|Means 4|
+|----|------------|------|------|------|------|
+|1|Sensing medicine|![image](https://github.com/CEER-C/C6/assets/131231087/0537c9cb-934d-4fd2-9bab-7cb7a3bebc2f)|![image](https://github.com/CEER-C/C6/assets/131231087/e78b2dac-f7d5-4d56-8d52-68bbdc47faa7)|![image](https://github.com/CEER-C/C6/assets/131231087/6129e1e4-b71d-443c-80c2-0c37b42c9b7e)|![image](https://github.com/CEER-C/C6/assets/131231087/e230f4b1-2611-446e-8887-4928839ce7d8)|
+|2|Movement|![image](https://github.com/CEER-C/C6/assets/131231087/f9c64673-33f2-4d95-96a0-f0c366c78346)|![image](https://github.com/CEER-C/C6/assets/131231087/93384208-1398-44ce-abf4-e069924632cd)|![image](https://github.com/CEER-C/C6/assets/131231087/cac1548b-0e22-46b7-8e15-2e0077082202)|![image](https://github.com/CEER-C/C6/assets/131231087/40cbbcb7-e3f1-4536-8f70-aaacca2c0db3)|
+|3|Indication|![image](https://github.com/CEER-C/C6/assets/131231087/ba308e58-234a-47c8-9f2b-3857eb288325)|![image](https://github.com/CEER-C/C6/assets/131231087/51182a88-a85f-437e-ac79-436bbe8e6b5a)|![image](https://github.com/CEER-C/C6/assets/131231087/574ecb50-6cbf-4231-a96a-1c04ad97aac7)|![image](https://github.com/CEER-C/C6/assets/131231087/95451345-cd44-4a04-889c-0bf5638f7da2)|
+|4|Dispensing motor|![image](https://github.com/CEER-C/C6/assets/131231087/18f9d136-84d5-410d-985f-c8b14f336da5)|![image](https://github.com/CEER-C/C6/assets/131231087/fb4f8c02-7e53-44bd-8d8f-ffeaa1bfc19c)|![image](https://github.com/CEER-C/C6/assets/131231087/c638060e-d2ea-4843-a416-b472ef5030ab)|![image](https://github.com/CEER-C/C6/assets/131231087/16611c91-5ded-42c8-9b36-90bb6547ba3a)|
 
 ## 2.6 Concept Selection
 ### 2.6.1 Concept 1:
-![WhatsApp Image 2023-05-13 at 13 36 34](https://github.com/CEER-C/C8/assets/131232727/578f59ac-f51f-4a3e-9797-9878070f08fe)
+remove this text and add image here 
 
 ### 2.6.2 Concept 2:
-![WhatsApp Image 2023-05-17 at 00 18 44](https://github.com/CEER-C/C8/assets/131232727/f8f70716-b848-49a0-ab0a-047e7981464c)
+remove this text and add image here 
 
 ### 2.6.3 Concept 3:
-![WhatsApp Image 2023-05-17 at 00 20 46](https://github.com/CEER-C/C8/assets/131232727/a9bf3f6a-1c7e-4dee-acf9-489c99497077)
+remove this text and add image here 
 
 ### 2.6.4 Concept 4:
-![WhatsApp Image 2023-05-20 at 21 15 29](https://github.com/CEER-C/C8/assets/131232727/c9a5218b-4d06-46d2-9890-33417e3216df)
+remove this text and add image here 
+
+
+
+
+
