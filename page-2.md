@@ -38,17 +38,20 @@ remove this text and add image here
 
 ## 2.6 Concept Selection
 ### 2.6.1 Concept 1:
-remove this text and add image here 
+![WhatsApp Image 2023-05-21 at 20 46 37](https://github.com/CEER-C/C6/assets/114761878/90e26611-f311-49eb-bd41-e0a5ed5564c2)
+
 
 ### 2.6.2 Concept 2:
-remove this text and add image here 
+![WhatsApp Image 2023-05-21 at 20 48 05](https://github.com/CEER-C/C6/assets/114761878/96912bb9-91a4-45ba-af57-5a342c33ea43)
+
 
 ### 2.6.3 Concept 3:
-..
+![WhatsApp Image 2023-05-21 at 20 48 05](https://github.com/CEER-C/C6/assets/114761878/a2016c06-6989-4092-b459-269e2aaf3076)
 
 
 ### 2.6.4 Concept 4:
-remove this text and add image here 
+![WhatsApp Image 2023-05-21 at 20 48 05](https://github.com/CEER-C/C6/assets/114761878/0c77e3d3-d5f5-4e12-917b-2aba9d844e7a)
+ 
 
 
 
