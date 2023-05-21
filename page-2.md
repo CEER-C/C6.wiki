@@ -1,42 +1,35 @@
 ## 2.1 Establishing functions
 
             Table 1: List of all identified functions
-| Sl.No | Functions |
-| ----- | --------- |
-| 1.|Automated dispensing of medical supplies|
-|2.|Dispensing emergency medications|
-|3.|Remote monitoring and management|
-|4.|Customization based on specific needs|
-|5.|Maintenance and self-check features|
-|6.|Multiple supply compartments|
-|7.|Real-time inventory tracking|
-|8.|Compact and portable design|
-|9.|Enhanced durability|
-|10.|Adjustable dispensing quantities|
+|sl no|Functions from user perspective|Functions from designer perspective|
+|----|----------------------------|------------------------------|
+|1| Machines which dispenses various pills | Bandages should also be dispensed |
+|2| Need indication after dispensing | Automatic refilling |
+|3| Need indication on start | LED or buzzer indicator on start |
+|4| Nense stock and notify if empty | Notification through display |
+|5| Displaying dispensed item after dispensing | Need manual buttons |
 
 
 
 ## 2.2 Function Tree
-![image](https://github.com/CEER-C/C8/assets/131232727/eb706456-8de6-48e1-b68c-50671d1bd276)
+!
 
 ## 2.3 Functional Clustering
-![Screenshot 2023-05-19 204601](https://github.com/CEER-C/C8/assets/131232727/a60bcb94-0e5c-4955-a44f-62a7eec4cee2)
+!
 
 
 
                              
 ## 2.4 Sub Systems Identified
-1. Sensing unit.
-2. Interface Unit.
-3. Indication. 
+1.Sensing medicines
+2.Movement
+3.Indication
+4.dispensing motor
+
+
      
 ## 2.5 Establishing Means-Morphological chart
-|Sl.no|subfunctions|Means1|Means2|Means3|Means4|
-|-----|------------|------|------|------|------|
-|1.|Sensing|![image](https://github.com/CEER-C/C8/assets/131232727/9f866103-7264-4526-b583-dd3732f22b93) IR Sensors|![image](https://github.com/CEER-C/C8/assets/131232727/9e0a1a75-28a5-45bd-b5d7-f4c77a8adc4a) Ultrasonic sensors|![image](https://github.com/CEER-C/C8/assets/131232727/fa0ccd1d-68cb-44dd-a4ed-aa1115f4af85) Photoelectric|![image](https://github.com/CEER-C/C8/assets/131232727/a77dc9f7-1cb0-4b18-8013-5d12349753a4) Proximity|
-|2.|Indication|![image](https://github.com/CEER-C/C8/assets/131232727/ab0ee9eb-d54b-404a-af0f-dba945302bbd) Buzzer|![image](https://github.com/CEER-C/C8/assets/131232727/d25f7c4e-1170-4bb0-8bdb-5ddef8d4d7da) Speaker|![image](https://github.com/CEER-C/C8/assets/131232727/48ee54cd-de31-4d10-8d16-c96cc76ceb0b) LED|![image](https://github.com/CEER-C/C8/assets/131232727/f7dca6b2-c203-4607-a3f5-49681b11c661) LCD Panel|
-|3.|Dispensing|![image](https://github.com/CEER-C/C8/assets/131232727/2e6efe0e-5e0c-4be7-a783-3193bde8852e) Stepper Motor|![image](https://github.com/CEER-C/C8/assets/131232727/00effd36-835c-467d-96c3-d05510448b54) DC Motor|![image](https://github.com/CEER-C/C8/assets/131232727/ed4544f2-f90d-4b16-a1c9-920d9abf3923) Servo Motor|![image](https://github.com/CEER-C/C8/assets/131232727/03482b52-f48f-4502-bb0f-bc6e4785f57d) Linear Motor|
-|4.|Movement|![image](https://github.com/CEER-C/C8/assets/131232727/90ee8638-eb87-4a9e-8aeb-00e19f60e6b9) wheels|![image](https://github.com/CEER-C/C8/assets/131232727/38ee48e4-5d41-4100-aa91-5ea6046133e0) Hopping|![image](https://github.com/CEER-C/C8/assets/131232727/6d01dbb3-f63e-437a-a57c-4d4a2dca4ec2) Conveyor belts|![image](https://github.com/CEER-C/C8/assets/131232727/e1baefb3-934a-497c-b3b0-28ffc74a8989) Slip/Skid|
+
 
 ## 2.6 Concept Selection
 ### 2.6.1 Concept 1:
